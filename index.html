@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            margin: 7% 0;
+            
+        }
+
+        .container {
+            width: 850px;
+            height: auto;
+            display: grid;
+            grid-template-columns: 600px auto;
+            grid-template-rows: 50px repeat(6, 40px) 50px;
+            gap: 10px;
+        }
+
+        .header {
+            background-color: purple;
+            color: white;
+            grid-column: 1 / -1;
+            grid-row: 1 / 2;
+        }
+
+        .article1 {
+            background-color: rgb(186, 186, 186);
+        }
+
+        .aside {
+            background-color: rgb(11, 239, 209);
+            grid-row: 2 / 8;
+            grid-column: 2 / 3;
+        }
+
+        .article2 {
+            background-color: rgb(186, 186, 186);
+        }
+
+        .article3 {
+            background-color: rgb(186, 186, 186);
+        }
+
+        .article4 {
+            background-color: rgb(186, 186, 186);
+        }
+
+        .article5 {
+            background-color: rgb(186, 186, 186);
+        }
+
+        .article6 {
+            background-color: rgb(186, 186, 186);
+        }
+
+        .footer {
+            background-color: yellow;
+            grid-column: 1 / -1;
+        }
+
+        .center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="header center">Header</div>
+        <div class="article1 center">Article1</div>
+        <div class="aside center">Aside</div>
+        <div class="article2 center">Article2</div>
+        <div class="article3 center">Article3</div>
+        <div class="article4 center">Article4</div>
+        <div class="article5 center">Article5</div>
+        <div class="article6 center">Article6</div>
+        <div class="footer center">Footer</div>
+    </div>
+</body>
+
+</html>
